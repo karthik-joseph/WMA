@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "/Users/karthikp/Documents/full-stack-developer/WMA/src/logs/.b1e9ab4535c5456364bdc4caf93f91cce7ac1779-audit.json",
+    "files": [
+        {
+            "date": 1779565239870,
+            "name": "/Users/karthikp/Documents/full-stack-developer/WMA/src/logs/failed-2026-05-24.log",
+            "hash": "a569c9e83d739c49103b544c42c2bcaedc8e96a90318ae2921bdfab779d2fc55"
+        }
+    ],
+    "hashType": "sha256"
+}
